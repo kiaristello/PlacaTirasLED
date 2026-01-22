@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PJ-050B")(type "KiCad")(uri "${KIPRJMOD}/Libreria/PJ-050B.kicad_sym")(options "")(descr ""))
+  (lib (name "IAH12040A007V-007-R.kikad_sym")(type "KiCad")(uri "${KIPRJMOD}/Libreria/IAH12040A007V-007-R.kikad_sym.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32-DEVKIT-V1")(type "KiCad")(uri "${KIPRJMOD}/Libreria/ESP32-DEVKIT-V1.kicad_sym")(options "")(descr ""))
+)
